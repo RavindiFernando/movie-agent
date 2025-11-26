@@ -1,0 +1,9 @@
+langchain
+langchain-openai
+langchain-community
+langchain-core
+chromadb
+python-dotenv
+datasets
+pandas
+tqdm
